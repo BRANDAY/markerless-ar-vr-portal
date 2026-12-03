@@ -95,8 +95,8 @@ connection check. How to work on each project:
   **Android Studio** as described in
   [Open in VS Code and Android Studio](app/README.md#open-in-vs-code-and-android-studio).
 - **Server** — VS Code with the Python extension, interpreter from the server's environment; see
-  [Open in VS Code](https://github.com/BRANDAY/arportal-localization-server#open-in-vs-code) in the
-  server README.
+  [Open in VS Code](https://github.com/BRANDAY/arportal-localization-server/blob/main/docs/guide.md#open-in-vs-code) in the
+  server's user guide.
 
 ## Quick start
 
