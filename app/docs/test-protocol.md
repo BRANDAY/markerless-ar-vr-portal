@@ -59,8 +59,8 @@ measurements say that centimetre accuracy is not to be expected from phone AR: p
 errors above 10 cm even on the best phones and a mean drift of 3.4–25.1 cm after walking
 away and back (Scargill et al., 2022), single-image localisation within 10 cm in about half
 of the cases (LaMAR benchmark). Sources and links:
-[`docs/research/tools-comparison.ru.md`](../../docs/research/tools-comparison.ru.md),
-section "Протокол для задания 5". The tolerance lives in one place in the code
+[`docs/research/tools-comparison.md`](../../docs/research/tools-comparison.md),
+section "Protocol for Task 5". The tolerance lives in one place in the code
 (`TOLERANCE` in [`src/measure/core/measurement.ts`](../src/measure/core/measurement.ts));
 the report tool prints the numbers themselves, so another tolerance can be applied later.
 

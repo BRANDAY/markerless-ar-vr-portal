@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="'Segoe UI Variable Display','Segoe UI',Inter,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#131d33"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfc3ad"/>
+      <stop offset="1" stop-color="#b4a78f"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#857866"/>
+      <stop offset="1" stop-color="#5f5547"/>
+    </linearGradient>
+    <linearGradient id="screenWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9cbb1"/>
+      <stop offset="1" stop-color="#bcae93"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d79c"/>
+      <stop offset="1" stop-color="#d79a52"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3445"/>
+      <stop offset="1" stop-color="#151b27"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a4860"/>
+      <stop offset="1" stop-color="#232c3d"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.5" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#fffbe8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#fffbe8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.55" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.35"/>
+    </radialGradient>
+    <pattern id="stones" width="96" height="48" patternUnits="userSpaceOnUse">
+      <rect width="96" height="48" fill="none"/>
+      <path d="M0 0.5H96M0 24.5H96M0.5 0V24M48.5 24V48" stroke="#9c8e76" stroke-width="2" opacity="0.55"/>
+      <rect x="52" y="4" width="40" height="17" fill="#a89a82" opacity="0.18"/>
+      <rect x="4" y="28" width="40" height="17" fill="#fff" opacity="0.07"/>
+    </pattern>
+    <pattern id="stonesSmall" width="60" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 0.5H60M0 15.5H60M0.5 0V15M30.5 15V30" stroke="#9c8e76" stroke-width="1.5" opacity="0.5"/>
+      <rect x="33" y="3" width="24" height="10" fill="#a89a82" opacity="0.18"/>
+    </pattern>
+    <pattern id="infill" width="40" height="26" patternUnits="userSpaceOnUse">
+      <rect width="40" height="26" fill="#c2b49a"/>
+      <path d="M2 3h16v9H2zM21 2h17v10H21zM3 15h11v9H3zM17 14h20v10H17z" fill="#b6a88d" stroke="#9a8b70" stroke-width="1.2"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="sceneClip"><rect x="600" y="40" width="640" height="560" rx="28"/></clipPath>
+    <clipPath id="screenClip"><rect x="846" y="76" width="228" height="448" rx="25"/></clipPath>
+    <clipPath id="archClip"><path d="M872 438V252A88 88 0 0 1 1048 252V438Z"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1040" cy="300" r="300" fill="#2dd4bf" opacity="0.06" filter="url(#soft)"/>
+
+  <!-- ===== Left: text ===== -->
+  <text x="64" y="104" fill="#5eead4" font-size="15" font-weight="600" letter-spacing="3">FESB · PROOF OF CONCEPT</text>
+  <text x="62" y="170" fill="#f8fafc" font-size="54" font-weight="700">Markerless</text>
+  <text x="62" y="230" fill="#f8fafc" font-size="54" font-weight="700">AR-to-VR Portal</text>
+  <g fill="#cbd5e1" font-size="20">
+    <text x="64" y="286">Walk through a historic building with your</text>
+    <text x="64" y="314">phone: a doorway to its lost interior opens</text>
+    <text x="64" y="342">in the real wall — in the same place every</text>
+    <text x="64" y="370">time, with no markers, QR codes or GPS.</text>
+  </g>
+  <g font-size="18" fill="#e2e8f0">
+    <circle cx="80" cy="425" r="15" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="80" y="431" fill="#5eead4" font-size="16" font-weight="700" text-anchor="middle">1</text>
+    <text x="108" y="431">Staff scan the room once</text>
+    <circle cx="80" cy="471" r="15" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="80" y="477" fill="#5eead4" font-size="16" font-weight="700" text-anchor="middle">2</text>
+    <text x="108" y="477">A server on the venue's PC recognises it</text>
+    <circle cx="80" cy="517" r="15" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="80" y="523" fill="#5eead4" font-size="16" font-weight="700" text-anchor="middle">3</text>
+    <text x="108" y="523">Walk through the door into VR and back</text>
+  </g>
+  <text x="64" y="590" fill="#64748b" font-size="14">React Native · ViroReact (ARCore) · self-hosted localisation server</text>
+
+  <!-- ===== Right: the real place ===== -->
+  <g clip-path="url(#sceneClip)">
+    <rect x="600" y="40" width="640" height="440" fill="url(#wall)"/>
+    <rect x="600" y="40" width="640" height="440" fill="url(#stones)"/>
+    <!-- walled-up arch of a lost doorway -->
+    <path d="M770 480V262A190 190 0 0 1 1150 262V480Z" fill="url(#infill)"/>
+    <path d="M770 480V262A190 190 0 0 1 1150 262V480" fill="none" stroke="#a3947a" stroke-width="30"/>
+    <path d="M770 480V262A190 190 0 0 1 1150 262V480" fill="none" stroke="#8d7f66" stroke-width="2" stroke-dasharray="2 26" stroke-dashoffset="0"/>
+    <path d="M755 480V262A205 205 0 0 1 1165 262V480" fill="none" stroke="#8d7f66" stroke-width="1.5" opacity="0.7"/>
+    <path d="M785 480V262A175 175 0 0 1 1135 262V480" fill="none" stroke="#8d7f66" stroke-width="1.5" opacity="0.7"/>
+    <!-- floor -->
+    <rect x="600" y="480" width="640" height="120" fill="url(#floor)"/>
+    <g stroke="#4f4639" stroke-width="1.5" opacity="0.55">
+      <path d="M600 520H1240M600 562H1240"/>
+      <path d="M700 480L600 590M820 480L760 600M940 480L930 600M1060 480L1100 600M1180 480L1240 560"/>
+    </g>
+    <!-- visual features the server matches -->
+    <g fill="#2dd4bf">
+      <circle cx="640" cy="92" r="3"/><circle cx="702" cy="150" r="3"/><circle cx="660" cy="236" r="3"/>
+      <circle cx="728" cy="318" r="3"/><circle cx="642" cy="402" r="3"/><circle cx="714" cy="452" r="3"/>
+      <circle cx="1196" cy="96" r="3"/><circle cx="1214" cy="190" r="3"/><circle cx="1182" cy="282" r="3"/>
+      <circle cx="1220" cy="372" r="3"/><circle cx="1176" cy="448" r="3"/><circle cx="800" cy="70" r="3"/>
+      <circle cx="1120" cy="66" r="3"/><circle cx="790" cy="420" r="3"/><circle cx="1134" cy="410" r="3"/>
+    </g>
+    <g stroke="#2dd4bf" stroke-width="1" opacity="0.35" fill="none">
+      <path d="M640 92L702 150L660 236L728 318L642 402L714 452"/>
+      <path d="M1196 96L1214 190L1182 282L1220 372L1176 448"/>
+    </g>
+    <rect x="600" y="40" width="640" height="560" fill="url(#vignette)"/>
+  </g>
+
+  <!-- ===== Person: arm, phone, hand, head ===== -->
+  <!-- arm (sleeve) -->
+  <path d="M842 652C860 610 892 578 930 560L978 588C948 606 918 632 900 660Z" fill="url(#jacket)"/>
+
+  <g transform="rotate(-4 960 300)">
+    <!-- glow behind the phone -->
+    <rect x="836" y="66" width="248" height="468" rx="34" fill="#2dd4bf" opacity="0.35" filter="url(#glow)"/>
+    <!-- hand behind the phone: heel of the palm and the fingers round the right edge -->
+    <g fill="#e2b48f" stroke="#b9845f" stroke-width="1.5">
+      <path d="M856 500C862 548 912 584 968 586C1020 588 1062 562 1076 520L1070 500Z"/>
+      <ellipse cx="1086" cy="326" rx="17" ry="15"/>
+      <ellipse cx="1090" cy="364" rx="17" ry="16"/>
+      <ellipse cx="1088" cy="403" rx="16" ry="15"/>
+      <ellipse cx="1082" cy="440" rx="14" ry="13"/>
+    </g>
+    <!-- phone body -->
+    <rect x="836" y="66" width="248" height="468" rx="34" fill="#0f172a"/>
+    <rect x="837.5" y="67.5" width="245" height="465" rx="32.5" fill="none" stroke="#475569" stroke-width="3"/>
+
+    <!-- screen: camera view with the restored doorway -->
+    <g clip-path="url(#screenClip)">
+      <rect x="846" y="76" width="228" height="448" fill="url(#screenWall)"/>
+      <rect x="846" y="76" width="228" height="448" fill="url(#stonesSmall)"/>
+      <rect x="846" y="438" width="228" height="86" fill="url(#floor)"/>
+      <path d="M846 470H1074M846 500H1074" stroke="#4f4639" stroke-width="1" opacity="0.5"/>
+      <!-- arch ring (stone) -->
+      <path d="M864 438V252A96 96 0 0 1 1056 252V438" fill="none" stroke="#a3947a" stroke-width="16"/>
+
+      <!-- the historic interior seen through the doorway -->
+      <g clip-path="url(#archClip)">
+        <rect x="872" y="160" width="176" height="280" fill="url(#warm)"/>
+        <!-- ceiling vault -->
+        <path d="M872 160H1048L1006 262H914Z" fill="#e8bf7d"/>
+        <path d="M914 262Q960 214 1006 262" fill="none" stroke="#c8904c" stroke-width="2"/>
+        <path d="M896 205Q960 150 1024 205" fill="none" stroke="#c8904c" stroke-width="2" opacity="0.7"/>
+        <!-- side walls -->
+        <path d="M872 160L914 262V352L872 440Z" fill="#d09552"/>
+        <path d="M1048 160L1006 262V352L1048 440Z" fill="#c4874a"/>
+        <!-- back wall -->
+        <rect x="914" y="262" width="92" height="90" fill="#f3d8a2"/>
+        <!-- arcade on the back wall -->
+        <g fill="#fff3d9" stroke="#d6a463" stroke-width="1">
+          <rect x="918" y="292" width="8" height="60"/><rect x="956" y="292" width="8" height="60"/><rect x="994" y="292" width="8" height="60"/>
+        </g>
+        <path d="M926 296Q941 276 956 296M964 296Q979 276 994 296" fill="none" stroke="#d6a463" stroke-width="2"/>
+        <path d="M934 300V352H948V300Q941 290 934 300ZM972 300V352H986V300Q979 290 972 300Z" fill="#fff8e4"/>
+        <!-- columns on the side walls -->
+        <g fill="#f6e7c9" stroke="#c48c4c" stroke-width="1">
+          <path d="M884 182L893 190V403L884 418Z"/>
+          <path d="M900 222L906 226V376L900 386Z"/>
+          <path d="M1036 182L1027 190V403L1036 418Z"/>
+          <path d="M1020 222L1014 226V376L1020 386Z"/>
+        </g>
+        <!-- floor tiles -->
+        <path d="M872 440H1048L1006 352H914Z" fill="#9a6436"/>
+        <g stroke="#e9c58d" stroke-width="1" opacity="0.7" fill="none">
+          <path d="M914 352L872 440M937 352L916 440M960 352V440M983 352L1004 440M1006 352L1048 440"/>
+          <path d="M906 368H1014M896 388H1024M884 412H1036"/>
+        </g>
+        <!-- light -->
+        <path d="M934 300L948 300L1000 440H880Z" fill="#fffbe8" opacity="0.22"/>
+        <ellipse cx="960" cy="300" rx="70" ry="80" fill="url(#light)" opacity="0.7"/>
+        <!-- chandelier -->
+        <path d="M960 160V214" stroke="#6b4a26" stroke-width="1.5"/>
+        <path d="M944 222Q960 232 976 222" fill="none" stroke="#6b4a26" stroke-width="2"/>
+        <circle cx="944" cy="219" r="3" fill="#fff6cf"/><circle cx="960" cy="226" r="3" fill="#fff6cf"/><circle cx="976" cy="219" r="3" fill="#fff6cf"/>
+      </g>
+
+      <!-- AR portal frame -->
+      <path d="M872 438V252A88 88 0 0 1 1048 252V438" fill="none" stroke="#2dd4bf" stroke-width="9" opacity="0.55" filter="url(#glow)"/>
+      <path d="M872 438V252A88 88 0 0 1 1048 252V438" fill="none" stroke="#5eead4" stroke-width="3"/>
+      <ellipse cx="960" cy="440" rx="96" ry="10" fill="none" stroke="#5eead4" stroke-width="1.5" opacity="0.6"/>
+
+      <!-- HUD -->
+      <rect x="858" y="90" width="34" height="22" rx="11" fill="#0f172a" opacity="0.8"/>
+      <text x="875" y="105.5" fill="#5eead4" font-size="11" font-weight="700" text-anchor="middle">AR</text>
+      <rect x="902" y="90" width="160" height="22" rx="11" fill="#0f172a" opacity="0.8"/>
+      <circle cx="916" cy="101" r="4" fill="#2dd4bf"/>
+      <text x="926" y="105.5" fill="#f1f5f9" font-size="11" font-weight="600">Room recognised</text>
+      <rect x="878" y="476" width="164" height="30" rx="15" fill="#0f172a" opacity="0.82"/>
+      <text x="960" y="495.5" fill="#f1f5f9" font-size="12" font-weight="600" text-anchor="middle">Door in place · walk in →</text>
+    </g>
+    <!-- camera notch -->
+    <circle cx="960" cy="83" r="3.5" fill="#1e293b"/>
+
+    <!-- thumb over the left edge -->
+    <path d="M834 520C826 492 826 452 836 420C840 408 856 408 858 422C860 450 856 486 860 514Z" fill="#e2b48f" stroke="#b9845f" stroke-width="1.5"/>
+    <path d="M840 428C842 422 850 421 852 428" fill="none" stroke="#b9845f" stroke-width="1.2"/>
+  </g>
+
+  <!-- back of the head and the shoulders, in front of the scene -->
+  <path d="M560 640C566 606 610 586 660 582H742C790 586 822 604 836 640Z" fill="url(#jacket)"/>
+  <ellipse cx="700" cy="560" rx="70" ry="82" fill="url(#hair)"/>
+  <path d="M640 520C660 488 720 474 760 512" fill="none" stroke="#3b465a" stroke-width="3" opacity="0.6"/>
+  <ellipse cx="770" cy="566" rx="9" ry="15" fill="#d9a983"/>
+</svg>

@@ -1,5 +1,7 @@
 # Markerless AR-to-VR Portal
 
+![A visitor holds up a phone in a historic building: on the screen a doorway opens in the real stone wall onto the building's lost interior](docs/images/preview.png)
+
 A proof of concept for a university assignment (FESB): a mobile app that shows a
 virtual doorway in augmented reality, lets the user see a virtual room through it,
 physically walk through it into VR and come back — and aims to restore that doorway
@@ -111,7 +113,35 @@ connection check. How to work on each project:
 
 ## Documents
 
-- [`docs/research/tools-comparison.ru.md`](docs/research/tools-comparison.ru.md) — a survey (in Russian)
-  of the tools considered for markerless persistent AR — visual positioning services, cloud anchors,
-  on-device options, app frameworks, portal techniques — with the reasoning behind the chosen approach
-  and a draft test protocol.
+All documents are in English.
+
+**Reports for the course** (each as a self-contained HTML page and as a PDF):
+
+- [`docs/reports/professor-report.pdf`](docs/reports/professor-report.pdf)
+  ([HTML](docs/reports/professor-report.html)) — what was done for Tasks 1–5 of the assignment, why a
+  self-hosted server instead of ReactVision's Advanced VPS, limitations, and where each algorithm is in the code.
+- [`docs/reports/methods-comparison.pdf`](docs/reports/methods-comparison.pdf)
+  ([HTML](docs/reports/methods-comparison.html)) — the methods for recognising the room and building its
+  3D map compared side by side, with our own measurements, and why this method was chosen.
+
+**Research and product:**
+
+- [`docs/research/tools-comparison.md`](docs/research/tools-comparison.md) — the survey written before
+  the work started (20 November 2026) of the tools for markerless persistent AR — visual positioning
+  services, cloud anchors, on-device options, app frameworks, portal techniques — and a draft test
+  protocol. The project then chose its own localisation server; why is in the methods comparison above.
+- [`docs/product/summary.md`](docs/product/summary.md) — a short summary of the product work, from a
+  university prototype to a product: the revisions, the research findings and the decisions taken.
+- [`docs/product/product-concept.md`](docs/product/product-concept.md),
+  [`competitors.md`](docs/product/competitors.md), [`ui-spec.md`](docs/product/ui-spec.md) and the
+  clickable [mockups](docs/product/mockups/index.html) — who the app is for, what exists already,
+  and the screens.
+- [`docs/cloud/cloud-connection.md`](docs/cloud/cloud-connection.md) — a plan for ReactVision's
+  Advanced VPS as a second way to hold the door, next to the self-hosted server (not tried yet).
+
+**App:** [`app/docs/test-protocol.md`](app/docs/test-protocol.md) (how the checks of Task 5 are run),
+[`app/docs/capture-format.md`](app/docs/capture-format.md) (what a room scan contains),
+[`app/docs/demo-video.md`](app/docs/demo-video.md) (the demo video script).
+
+The picture at the top is [`docs/images/preview.png`](docs/images/preview.png); its source is
+[`preview.svg`](docs/images/preview.svg).
