@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 880" width="1240" height="880" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10Z" fill="#5f6b7a"/></marker>
+  <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker>
+  <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10Z" fill="#fbbf24"/></marker>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0b1220" flood-opacity="0.18"/></filter>
+</defs>
+<rect x="0.5" y="0.5" width="1239" height="879" rx="18" fill="#ffffff" stroke="#d6dde6"/>
+<text x="36" y="48" font-size="22" fill="#0f172a" font-weight="700" text-anchor="start" opacity="1.0">Level 2 · Containers</text>
+<text x="36" y="74" font-size="15" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">What runs on the phone and on the PC, and where the data lives.</text>
+<rect x="330" y="100" width="880" height="580" rx="14" fill="#f5f8fc" stroke="#7a8796" stroke-width="1.5" stroke-dasharray="9 6"/>
+<text x="348" y="646" font-size="16" fill="#334155" font-weight="700" text-anchor="start" opacity="1.0">Markerless AR-to-VR Portal</text>
+<text x="348" y="665" font-size="13" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">[Software System]</text>
+<circle cx="140" cy="127" r="27" fill="#08427b" filter="url(#sh)"/>
+<rect x="30.0" y="150" width="220" height="110" rx="26" fill="#08427b" filter="url(#sh)"/>
+<text x="140" y="189.725" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">Visitor</text>
+<text x="140" y="207.275" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">[Person]</text>
+<text x="140" y="232.175" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">Opens the app, walks in.</text>
+<circle cx="140" cy="347" r="27" fill="#08427b" filter="url(#sh)"/>
+<rect x="30.0" y="370" width="220" height="110" rx="26" fill="#08427b" filter="url(#sh)"/>
+<text x="140" y="409.725" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">Staff member</text>
+<text x="140" y="427.27500000000003" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">[Person]</text>
+<text x="140" y="452.175" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">Scans, places the door.</text>
+<rect x="380" y="140" width="300" height="300" rx="12" fill="#438dd5" stroke="#438dd5" stroke-width="1.5" filter="url(#sh)"/>
+<text x="530.0" y="247.05" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">Mobile app</text>
+<text x="530.0" y="264.6" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">[Container: Android; React Native 0.88,</text>
+<text x="530.0" y="282.15000000000003" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">Expo SDK 58, ViroReact 3.2]</text>
+<text x="530.0" y="307.05" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">Staff and visitor modes: scans the</text>
+<text x="530.0" y="325.95" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">room, shows the door and the portal</text>
+<text x="530.0" y="344.84999999999997" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">into the virtual room.</text>
+<path d="M380 512V618A150.0 12 0 0 0 680 618V512" fill="#438dd5" filter="url(#sh)"/>
+<ellipse cx="530.0" cy="512" rx="150.0" ry="12" fill="#438dd5"/>
+<ellipse cx="530.0" cy="512" rx="150.0" ry="12" fill="none" stroke="#ffffff" stroke-opacity="0.55"/>
+<text x="530.0" y="546.275" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">Phone storage</text>
+<text x="530.0" y="563.8249999999999" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">[Container: files on the phone]</text>
+<text x="530.0" y="588.7249999999999" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">Server address, preferences, staff</text>
+<text x="530.0" y="607.6249999999999" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">PIN, measurements.</text>
+<rect x="880" y="140" width="300" height="210" rx="12" fill="#438dd5" stroke="#438dd5" stroke-width="1.5" filter="url(#sh)"/>
+<text x="1030.0" y="202.05" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">Localisation server</text>
+<text x="1030.0" y="219.60000000000002" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">[Container: Python 3.13, FastAPI, on a</text>
+<text x="1030.0" y="237.15000000000003" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">PC in the same Wi-Fi]</text>
+<text x="1030.0" y="262.05" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">Builds room maps, recognises a room</text>
+<text x="1030.0" y="280.95" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">from a clip, keeps the door; its own</text>
+<text x="1030.0" y="299.84999999999997" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">monitoring panel.</text>
+<path d="M880 442V558A150.0 12 0 0 0 1180 558V442" fill="#438dd5" filter="url(#sh)"/>
+<ellipse cx="1030.0" cy="442" rx="150.0" ry="12" fill="#438dd5"/>
+<ellipse cx="1030.0" cy="442" rx="150.0" ry="12" fill="none" stroke="#ffffff" stroke-opacity="0.55"/>
+<text x="1030.0" y="481.275" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">Room maps</text>
+<text x="1030.0" y="498.825" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">[Container: files on the PC, data/maps]</text>
+<text x="1030.0" y="523.725" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">Per room: 3D map, plan, 3D model,</text>
+<text x="1030.0" y="542.625" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">the door.</text>
+<rect x="380" y="720" width="300" height="110" rx="12" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.5" filter="url(#sh)"/>
+<text x="530.0" y="759.725" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">ARCore</text>
+<text x="530.0" y="777.275" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">[Software System: on the phone]</text>
+<text x="530.0" y="802.175" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">Camera tracking, planes, depth.</text>
+<rect x="880" y="720" width="300" height="110" rx="12" fill="#ffffff" stroke="#5f6b7a" stroke-width="1.5" stroke-dasharray="7 5" filter="url(#sh)"/>
+<text x="1030.0" y="759.725" font-size="17" fill="#475569" font-weight="700" text-anchor="middle" opacity="1.0">Cloud localisation</text>
+<text x="1030.0" y="777.275" font-size="13" fill="#475569" font-weight="400" text-anchor="middle" opacity="0.85">[Software Systems, external, optional]</text>
+<text x="1030.0" y="802.175" font-size="14" fill="#475569" font-weight="400" text-anchor="middle" opacity="0.95">Provider code written, never run.</text>
+<path d="M250 205L380 205" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="315" y="192" font-size="13.5" fill="#334155" font-weight="600" text-anchor="middle" opacity="1.0">Looks, walks in</text>
+<path d="M250 420L380 420" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="312" y="408" font-size="13.5" fill="#334155" font-weight="600" text-anchor="middle" opacity="1.0">Scans the room</text>
+<path d="M680 245L880 245" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="780" y="190" font-size="13.5" fill="#334155" font-weight="600" text-anchor="middle" opacity="1.0">Uploads recordings, sends</text>
+<text x="780" y="207" font-size="13.5" fill="#334155" font-weight="600" text-anchor="middle" opacity="1.0">clips, saves the door</text>
+<text x="780" y="224" font-size="12.5" fill="#64748b" font-weight="400" text-anchor="middle" opacity="1.0">[HTTP/JSON on the local</text>
+<text x="780" y="240" font-size="12.5" fill="#64748b" font-weight="400" text-anchor="middle" opacity="1.0">Wi-Fi]</text>
+<path d="M530 440L530 500" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="542" y="466" font-size="13.5" fill="#334155" font-weight="600" text-anchor="start" opacity="1.0">Remembers the server</text>
+<text x="542" y="483" font-size="13.5" fill="#334155" font-weight="600" text-anchor="start" opacity="1.0">and settings</text>
+<path d="M1030 350L1030 430" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="1042" y="384" font-size="13.5" fill="#334155" font-weight="600" text-anchor="start" opacity="1.0">Builds and reads</text>
+<text x="1042" y="401" font-size="13.5" fill="#334155" font-weight="600" text-anchor="start" opacity="1.0">maps</text>
+<text x="1042" y="418" font-size="12.5" fill="#64748b" font-weight="400" text-anchor="start" opacity="1.0">[files]</text>
+<path d="M380 432L355 432L355 775L380 775" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="346" y="712" font-size="13.5" fill="#334155" font-weight="600" text-anchor="end" opacity="1.0">Camera and tracking</text>
+<text x="346" y="729" font-size="12.5" fill="#64748b" font-weight="400" text-anchor="end" opacity="1.0">[ViroReact]</text>
+<path d="M680 400L780 400L780 775L880 775" fill="none" stroke="#5f6b7a" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="790" y="600" font-size="13.5" fill="#334155" font-weight="600" text-anchor="start" opacity="1.0">Finds the</text>
+<text x="790" y="617" font-size="13.5" fill="#334155" font-weight="600" text-anchor="start" opacity="1.0">room</text>
+<text x="790" y="634" font-size="13.5" fill="#334155" font-weight="600" text-anchor="start" opacity="1.0">(optional)</text>
+<text x="790" y="651" font-size="12.5" fill="#64748b" font-weight="400" text-anchor="start" opacity="1.0">[HTTPS]</text>
+<circle cx="45" cy="861" r="8" fill="#08427b"/>
+<text x="62" y="866" font-size="13" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">Person</text>
+<rect x="111.4" y="853" width="18" height="16" rx="4" fill="#438dd5"/>
+<text x="137.4" y="866" font-size="13" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">Container</text>
+<rect x="207.5" y="853" width="18" height="16" rx="4" fill="#8a8a8a"/>
+<text x="233.5" y="866" font-size="13" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">Other system</text>
+<rect x="324.3" y="853" width="18" height="16" rx="4" fill="none" stroke="#5f6b7a" stroke-dasharray="4 3"/>
+<text x="350.3" y="866" font-size="13" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">Optional</text>
+</svg>

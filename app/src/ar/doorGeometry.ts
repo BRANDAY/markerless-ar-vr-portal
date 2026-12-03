@@ -16,7 +16,7 @@ export const DOOR = {
 
 /**
  * The door model's origin is the CENTRE OF THE OPENING (the portal renderer needs that,
- * see README), while a door pose from a provider means "on the floor, middle of the
+ * see docs/architecture.md), while a door pose from a provider means "on the floor, middle of the
  * threshold". This is the distance between the two.
  */
 export const DOOR_ORIGIN_HEIGHT = DOOR.openingHeight / 2 + DOOR.thresholdHeight;

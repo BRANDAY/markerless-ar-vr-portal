@@ -72,7 +72,7 @@ verdict.
 ## What is needed
 
 - The phone with the app, the PC with the localization server, both in one network
-  ([README, "Connect to the localization server"](../README.md#connect-to-the-localization-server)).
+  ([the scenario, "Connect to the localization server"](scenario.md#connect-to-the-localization-server)).
 - Masking tape and a tape measure.
 - A room with a door opening that stays as it is for all tests. The door leaf stays open
   at the same angle in every session, including the scan.
@@ -88,7 +88,7 @@ verdict.
    app does not use it.
 2. Measure the width between the two corners with the tape measure and write it down.
 3. **Scan and build** the room as in
-   [README, "The scenario, step by step"](../README.md#the-scenario-step-by-step): provider
+   [the scenario, "The scenario, step by step"](scenario.md#the-scenario-step-by-step): provider
    `self-hosted`, `Scan room`, `Record` for 60–120 s with the whole door in view, `Upload`.
    Wait for the door to appear in the opening.
 4. Write down the conditions of the scan: time of day, which lamps are on, curtains.

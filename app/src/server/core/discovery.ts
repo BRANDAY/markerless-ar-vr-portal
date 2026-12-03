@@ -10,7 +10,7 @@
  * the phone could not resolve any address it did not already know - including the
  * server's ("no route to host") and, once, the router's, at which point Android dropped
  * the Wi-Fi connection. At 5 and at 8 addresses a second every broadcast arrived; at 15
- * the blocking started. See the README, "Why the search is slow".
+ * the blocking started. See docs/scenario.md, "Why the search is slow".
  */
 import { type ServerAddress, toBaseUrl } from './address';
 import type { ProbeResult } from './client';

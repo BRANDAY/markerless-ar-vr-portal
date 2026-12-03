@@ -103,7 +103,7 @@ writePng('room_ceiling.png', SIZE, (x, y) => {
 // ---------------------------------------------------------------------------------------
 //
 // What the ViroReact portal renderer needs from the child of <ViroPortal> (read from the
-// virocore sources, see README "How the portal works"):
+// virocore sources, see docs/architecture.md, "How the portal works"):
 //  * it must be a Viro3DObject (primitives are rejected by the Android bridge);
 //  * the inner scene is visible only where the model has geometry whose diffuse TEXTURE
 //    alpha is <= 0.1 - an empty hole shows nothing, so the opening is filled with a

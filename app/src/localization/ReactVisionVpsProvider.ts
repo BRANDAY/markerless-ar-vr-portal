@@ -57,7 +57,7 @@ const MIN_ANSWER_GAP_MS = 2000;
  * that stands is the door layer's rule, the same as for the venue's server.
  *
  * NOT RUN AT ALL: there is no ReactVision account yet. Neither a device nor the service
- * has seen this code; what it assumes about the service is listed in the README.
+ * has seen this code; what it assumes about the service is listed in docs/interface.md.
  */
 export class ReactVisionVpsProvider extends BaseProvider {
   readonly id: ProviderId = 'reactvision-vps';

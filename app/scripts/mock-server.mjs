@@ -6,7 +6,7 @@
 //   node scripts/mock-server.mjs --port 9000 --name "Test PC" --api-version 2
 //
 // Stop with Ctrl+C. Like the real server it must be reachable from the phone: same Wi-Fi,
-// and the PC's firewall has to allow inbound TCP on the port (see README).
+// and the PC's firewall has to allow inbound TCP on the port (see docs/scenario.md, "Connect to the localization server").
 import { createServer } from 'node:http';
 import { hostname, networkInterfaces } from 'node:os';
 
