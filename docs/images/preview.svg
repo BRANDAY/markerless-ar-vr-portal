@@ -106,33 +106,57 @@
     <!-- visual features the server matches -->
     <g fill="#2dd4bf">
       <circle cx="640" cy="92" r="3"/><circle cx="702" cy="150" r="3"/><circle cx="660" cy="236" r="3"/>
-      <circle cx="728" cy="318" r="3"/><circle cx="642" cy="402" r="3"/><circle cx="714" cy="452" r="3"/>
+      <circle cx="632" cy="312" r="3"/><circle cx="648" cy="396" r="3"/><circle cx="626" cy="466" r="3"/>
       <circle cx="1196" cy="96" r="3"/><circle cx="1214" cy="190" r="3"/><circle cx="1182" cy="282" r="3"/>
       <circle cx="1220" cy="372" r="3"/><circle cx="1176" cy="448" r="3"/><circle cx="800" cy="70" r="3"/>
       <circle cx="1120" cy="66" r="3"/><circle cx="790" cy="420" r="3"/><circle cx="1134" cy="410" r="3"/>
     </g>
     <g stroke="#2dd4bf" stroke-width="1" opacity="0.35" fill="none">
-      <path d="M640 92L702 150L660 236L728 318L642 402L714 452"/>
+      <path d="M640 92L702 150L660 236L632 312L648 396L626 466"/>
       <path d="M1196 96L1214 190L1182 282L1220 372L1176 448"/>
     </g>
     <rect x="600" y="40" width="640" height="560" fill="url(#vignette)"/>
+
+    <!-- the visitor: walking, holding the phone up towards the wall -->
+    <g id="visitor" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="722" cy="580" rx="64" ry="6" fill="#000" opacity="0.2"/>
+      <!-- far leg, stepping off the toes -->
+      <path d="M708 416L697 490L677 558" fill="none" stroke="#151c2a" stroke-width="20"/>
+      <path d="M667 552C661 560 664 570 672 572L694 578C700 575 697 566 688 562Z" fill="#0b1019"/>
+      <!-- near leg, heel on the ground -->
+      <path d="M718 416L737 490L747 562" fill="none" stroke="#1e293b" stroke-width="21"/>
+      <path d="M737 556L758 559C772 562 782 569 784 578H737Z" fill="#0f172a"/>
+      <!-- far arm and hand, behind the body -->
+      <path d="M728 322L746 366L776 330" fill="none" stroke="#2a3548" stroke-width="14"/>
+      <ellipse cx="779" cy="326" rx="6" ry="8" fill="#c99872"/>
+      <!-- the phone, camera towards the wall, screen towards the face -->
+      <g transform="rotate(-8 776 318)">
+        <rect x="772" y="294" width="8" height="48" rx="2.5" fill="#0f172a"/>
+        <rect x="771" y="297" width="2" height="42" rx="1" fill="#5eead4"/>
+      </g>
+      <!-- body -->
+      <path d="M696 318C690 354 691 392 695 422H735C740 388 741 352 738 322C733 309 719 305 707 307C701 309 698 313 696 318Z" fill="url(#jacket)"/>
+      <path d="M710 290H726V312H710Z" fill="#cf9f7b"/>
+      <!-- head, looking down at the phone -->
+      <ellipse cx="723" cy="270" rx="19" ry="22" fill="#e2b48f"/>
+      <path d="M740 265L747 275L741 278Z" fill="#e2b48f"/>
+      <path d="M704 275C700 253 712 246 724 246C736 246 743 252 742 261C734 255 725 257 719 265C715 273 714 283 709 293C705 289 703 282 704 275Z" fill="#1f2937"/>
+      <ellipse cx="716" cy="275" rx="4" ry="6" fill="#cf9f7b"/>
+      <circle cx="735" cy="270" r="1.8" fill="#1f2937"/>
+      <!-- near arm and hand -->
+      <path d="M714 322L721 372L768 334" fill="none" stroke="#44536e" stroke-width="16"/>
+      <ellipse cx="771" cy="331" rx="7" ry="9" fill="#e2b48f" transform="rotate(-30 771 331)"/>
+    </g>
   </g>
 
-  <!-- ===== Person: arm, phone, hand, head ===== -->
-  <!-- arm (sleeve) -->
-  <path d="M842 652C860 610 892 578 930 560L978 588C948 606 918 632 900 660Z" fill="url(#jacket)"/>
+  <!-- what the visitor's camera sees, enlarged -->
+  <path d="M778 316L820 75L853 542Z" fill="#2dd4bf" opacity="0.10"/>
+  <path d="M778 316L820 75M778 316L853 542" stroke="#5eead4" stroke-width="1.5" stroke-dasharray="5 6" opacity="0.7"/>
 
+  <!-- ===== The phone screen, enlarged ===== -->
   <g transform="rotate(-4 960 300)">
     <!-- glow behind the phone -->
     <rect x="836" y="66" width="248" height="468" rx="34" fill="#2dd4bf" opacity="0.35" filter="url(#glow)"/>
-    <!-- hand behind the phone: heel of the palm and the fingers round the right edge -->
-    <g fill="#e2b48f" stroke="#b9845f" stroke-width="1.5">
-      <path d="M856 500C862 548 912 584 968 586C1020 588 1062 562 1076 520L1070 500Z"/>
-      <ellipse cx="1086" cy="326" rx="17" ry="15"/>
-      <ellipse cx="1090" cy="364" rx="17" ry="16"/>
-      <ellipse cx="1088" cy="403" rx="16" ry="15"/>
-      <ellipse cx="1082" cy="440" rx="14" ry="13"/>
-    </g>
     <!-- phone body -->
     <rect x="836" y="66" width="248" height="468" rx="34" fill="#0f172a"/>
     <rect x="837.5" y="67.5" width="245" height="465" rx="32.5" fill="none" stroke="#475569" stroke-width="3"/>
@@ -203,14 +227,6 @@
     <!-- camera notch -->
     <circle cx="960" cy="83" r="3.5" fill="#1e293b"/>
 
-    <!-- thumb over the left edge -->
-    <path d="M834 520C826 492 826 452 836 420C840 408 856 408 858 422C860 450 856 486 860 514Z" fill="#e2b48f" stroke="#b9845f" stroke-width="1.5"/>
-    <path d="M840 428C842 422 850 421 852 428" fill="none" stroke="#b9845f" stroke-width="1.2"/>
   </g>
 
-  <!-- back of the head and the shoulders, in front of the scene -->
-  <path d="M560 640C566 606 610 586 660 582H742C790 586 822 604 836 640Z" fill="url(#jacket)"/>
-  <ellipse cx="700" cy="560" rx="70" ry="82" fill="url(#hair)"/>
-  <path d="M640 520C660 488 720 474 760 512" fill="none" stroke="#3b465a" stroke-width="3" opacity="0.6"/>
-  <ellipse cx="770" cy="566" rx="9" ry="15" fill="#d9a983"/>
 </svg>

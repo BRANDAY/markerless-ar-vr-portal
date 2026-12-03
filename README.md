@@ -1,6 +1,6 @@
 # Markerless AR-to-VR Portal
 
-![A visitor holds up a phone in a historic building: on the screen a doorway opens in the real stone wall onto the building's lost interior](docs/images/preview.png)
+![A visitor walks through a historic building holding up a phone: on its screen a doorway opens in the real stone wall onto the building's lost interior](docs/images/preview.png)
 
 A proof of concept for a university assignment (FESB): a mobile app that shows a
 virtual doorway in augmented reality, lets the user see a virtual room through it,
